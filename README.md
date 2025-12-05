@@ -72,6 +72,7 @@ Funcionalidades avanzadas: acceso remoto, cámaras, NAS, etc.
 - [Cloudflare Tunnel](./07-avanzado/01-cloudflare-tunnel.md)
 - [Tailscale VPN](./07-avanzado/02-tailscale-vpn.md)
 - [Servidor NAS con Docker](./07-avanzado/03-servidor-nas-con-docker.md)
+- [Nextcloud - Instalación y Configuración](./07-avanzado/04-nextcloud-instalacion-y-configuracion.md) ☁️
 - [Frigate - Cámaras con IA](./07-avanzado/04-frigate-camaras-ia.md)
 - [Optimización y monitorización](./07-avanzado/05-optimizacion-y-monitorizacion.md)
 
@@ -110,6 +111,7 @@ Sigue la guía en orden desde [01-introduccion](./01-introduccion/) para entende
 - ✅ Conectar dispositivos Zigbee, WiFi y Matter
 - ✅ Crear automatizaciones inteligentes
 - ✅ Acceder de forma segura desde cualquier lugar
+- ✅ Configurar tu propia nube privada con Nextcloud
 - ✅ Mantener backups y actualizar servicios
 
 ---
