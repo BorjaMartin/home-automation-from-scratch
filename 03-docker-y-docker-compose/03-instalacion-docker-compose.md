@@ -580,7 +580,10 @@ Antes de continuar, asegúrate de que:
 3. ✅ **Instalación** (este documento)
 4. ⏭️ **Comandos básicos** - Aprender a usar Docker en el día a día
 5. ⏭️ **Mejores prácticas** - Optimizar y asegurar tus contenedores
+6. ⏭️ **Monitorización y recuperación automática** - Configurar Autoheal, Uptime Kuma y Watchdog para mantener tus servicios funcionando
 
 ---
 
 **💡 Consejo**: Practica ejecutando algunos contenedores de prueba antes de pasar a aplicaciones complejas. Familiarízate con los comandos básicos.
+
+**🔧 Recomendación**: Una vez tengas tus servicios funcionando, configura la monitorización y recuperación automática siguiendo el documento [07-monitorizacion-y-recuperacion-automatica.md](07-monitorizacion-y-recuperacion-automatica.md). Esto te ayudará a mantener tus servicios disponibles sin intervención manual.

@@ -125,20 +125,49 @@
 │   ├── PARTE 9: CI/CD
 │   └── PARTE 10: Troubleshooting
 │
-└── 06-glosario-y-conceptos-avanzados.md        # 📖 Referencia extendida
-    ├── Glosario completo A-Z
-    ├── Conceptos avanzados
-    │   ├── Container Orchestration
-    │   ├── Container Runtimes
-    │   ├── Rootless Docker
-    │   ├── Docker in Docker
-    │   ├── Registries privados
-    │   ├── Service Mesh
-    │   └── Serverless Containers
-    ├── Patrones de diseño
-    ├── Debugging avanzado
-    ├── Recursos de aprendizaje
-    └── Comparativa con alternativas
+├── 06-glosario-conceptos-avanzados.md          # 📖 Referencia extendida
+│   ├── Glosario completo A-Z
+│   ├── Conceptos avanzados
+│   │   ├── Container Orchestration
+│   │   ├── Container Runtimes
+│   │   ├── Rootless Docker
+│   │   ├── Docker in Docker
+│   │   ├── Registries privados
+│   │   ├── Service Mesh
+│   │   └── Serverless Containers
+│   ├── Patrones de diseño
+│   ├── Debugging avanzado
+│   ├── Recursos de aprendizaje
+│   └── Comparativa con alternativas
+│
+└── 07-monitorizacion-y-recuperacion-automatica.md  # 🔧 Monitorización y recuperación
+    ├── Autoheal para Docker
+    │   ├── ¿Qué es Autoheal?
+    │   ├── Instalación con Docker Compose
+    │   ├── Configuración avanzada
+    │   └── Verificación de funcionamiento
+    │
+    ├── Uptime Kuma - Monitorización
+    │   ├── ¿Qué es Uptime Kuma?
+    │   ├── Instalación y configuración inicial
+    │   ├── Configurar notificaciones via Telegram
+    │   │   ├── Crear bot en Telegram (@BotFather)
+    │   │   ├── Obtener Chat ID
+    │   │   └── Configurar en Uptime Kuma
+    │   ├── Tipos de monitores
+    │   └── Mejores prácticas
+    │
+    ├── Watchdog del Sistema
+    │   ├── ¿Qué es el Watchdog?
+    │   ├── Verificar soporte de hardware
+    │   ├── Configuración en Ubuntu Server
+    │   ├── Configuración avanzada
+    │   └── Integración con Uptime Kuma
+    │
+    ├── Integración completa
+    │   └── Stack de monitorización completo
+    │
+    └── Solución de problemas
 ```
 
 ---
@@ -292,14 +321,15 @@ Doc 3 (troubleshooting) o Doc 5 (parte 10)
 - ✅ 03-instalacion-docker-compose.md - Instalación
 - ✅ 04-comandos-basicos.md - Comandos
 - ✅ 05-mejores-practicas.md - Mejores prácticas
-- ✅ 06-glosario-y-conceptos-avanzados.md - Glosario
-- ✅ INDICE.md - Este archivo
+- ✅ 06-glosario-conceptos-avanzados.md - Glosario
+- ✅ 07-monitorizacion-y-recuperacion-automatica.md - Monitorización y recuperación
+- ✅ indice_docker.md - Este archivo
 
 ---
 
-**Total de páginas**: ~315  
-**Tiempo total de lectura**: 5-6 horas  
+**Total de páginas**: ~400  
+**Tiempo total de lectura**: 6-7 horas  
 **Nivel**: Principiante a Avanzado  
-**Última actualización**: Noviembre 2024
+**Última actualización**: Diciembre 2024
 
 **¡Comienza tu aprendizaje en [README.md](README.md)!** 📚🐳

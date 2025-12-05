@@ -118,6 +118,37 @@ Guía profesional de optimización y seguridad:
 
 ---
 
+### 6. [Glosario y Conceptos Avanzados](06-glosario-conceptos-avanzados.md)
+Referencia extendida de términos y conceptos avanzados:
+- Glosario completo A-Z
+- Conceptos avanzados (Container Orchestration, Rootless Docker, etc.)
+- Patrones de diseño
+- Debugging avanzado
+- Recursos de aprendizaje
+
+**⏱️ Tiempo estimado**: Referencia (consulta según necesidad)
+
+---
+
+### 7. [Monitorización y Recuperación Automática](07-monitorizacion-y-recuperacion-automatica.md)
+Guía completa para mantener tus servicios funcionando:
+- **Autoheal para Docker:**
+  - Reinicio automático de contenedores que fallen
+  - Configuración y ejemplos prácticos
+- **Uptime Kuma:**
+  - Monitorización de servicios
+  - Configuración de notificaciones via Telegram
+  - Dashboard y alertas
+- **Watchdog del sistema:**
+  - Reinicio automático del servidor ante fallos críticos
+  - Configuración en Ubuntu Server
+- Integración completa de todos los componentes
+- Solución de problemas
+
+**⏱️ Tiempo estimado**: 1 hora
+
+---
+
 ## 🚀 Cómo usar esta documentación
 
 ### Para principiantes absolutos
@@ -129,6 +160,7 @@ Si nunca has usado Docker:
 4. **Practica**: Ejecuta los ejemplos del documento 2
 5. **Aprende comandos**: Usa [04-comandos-basicos.md](04-comandos-basicos.md) como referencia
 6. **Mejora**: Lee [05-mejores-practicas.md](05-mejores-practicas.md)
+7. **Monitorea**: Configura [07-monitorizacion-y-recuperacion-automatica.md](07-monitorizacion-y-recuperacion-automatica.md) para mantener tus servicios funcionando
 
 ### Para desarrolladores con experiencia básica
 Si ya conoces Docker pero quieres profundizar:
@@ -172,6 +204,7 @@ Al completar esta documentación, serás capaz de:
 - ✅ Aplicar mejores prácticas de seguridad
 - ✅ Configurar entornos de desarrollo y producción
 - ✅ Implementar backup y monitoreo
+- ✅ Configurar Autoheal, Uptime Kuma y Watchdog
 - ✅ Integrar Docker en CI/CD
 
 ---
