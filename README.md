@@ -70,7 +70,7 @@ Crea automatizaciones útiles para tu hogar.
 ### [🚀 07 - Avanzado](./07-avanzado/)
 Funcionalidades avanzadas: acceso remoto, cámaras, NAS, etc.
 - [Cloudflare Tunnel](./07-avanzado/01-cloudflare-tunnel.md)
-- [Tailscale VPN](./07-avanzado/02-tailscale-vpn.md)
+- [Tailscale VPN](./07-avanzado/02-tailscale-vpn.md) - Instalación nativa recomendada
 - [Servidor NAS con Docker](./07-avanzado/03-servidor-nas-con-docker.md)
 - [Frigate - Cámaras con IA](./07-avanzado/04-frigate-camaras-ia.md)
 - [Optimización y monitorización](./07-avanzado/05-optimizacion-y-monitorizacion.md)
