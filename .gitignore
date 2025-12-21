@@ -1,1 +1,78 @@
+# Archivos de Cursor/Claude
 .claude/*
+
+# Archivos de entorno y configuración sensible
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+.env.test
+*.env
+!*.env.example
+
+# Secrets y credenciales
+secrets/
+*.pem
+*.key
+*.crt
+*.cert
+*.p12
+*.pfx
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+*.secret
+*.token
+
+# Configuraciones de producción
+config/production/
+docker-compose.override.yml
+docker-compose.prod.yml
+
+# Logs y datos temporales
+*.log
+logs/
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# Datos de aplicaciones (Home Assistant, etc.)
+home-assistant/config/secrets.yaml
+home-assistant/config/.storage/
+home-assistant/config/.cloud/
+*.db
+*.sqlite
+*.sqlite3
+
+# Backups con información sensible
+backups/
+*.backup
+*.bak
+
+# Archivos de configuración local
+local_config/
+local/
+*.local
+
+# Certificados SSL/TLS
+ssl/
+certs/
+*.crt
+*.key
+*.pem
+
+# Archivos de configuración con credenciales
+**/secrets.yaml
+**/configuration.yaml
+!**/configuration.yaml.example
+**/secrets/
+
+# Variables de entorno específicas
+.envrc
+.env.localhost
+.env.*.secret
+
+scripts/*
