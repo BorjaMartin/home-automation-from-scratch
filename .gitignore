@@ -1,5 +1,6 @@
 # Archivos de Cursor/Claude
 .claude/*
+.cursorrules
 
 # Archivos de entorno y configuración sensible
 .env
